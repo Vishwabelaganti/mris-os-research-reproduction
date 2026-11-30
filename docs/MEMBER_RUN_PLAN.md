@@ -1,12 +1,12 @@
 # Member run plan: larger reduced-scale runs
 
-**For each member.** Follow your own section exactly. Steps are in order. Everything here runs on an 8 GB Apple Silicon Mac.
+**For each member and their AI agent.** Follow your own section exactly. Steps are in order. Everything here runs on an 8 GB Apple Silicon Mac.
 
 The instructor approved reduced-scale simulations on 2026-10-30, so this plan never claims to be a full paper reproduction. Its goal is to move each figure closer to the paper's load, using the original MRIS code, and to record honest evidence.
 
 Background: [AZURE_VALIDATION.md](AZURE_VALIDATION.md) (what has already been run and measured) and [FIGURE_REPRODUCTION.md](FIGURE_REPRODUCTION.md) (paper parameters).
 
-## Rules for everyone (do not skip)
+## Rules for everyone (agents: do not skip)
 
 1. **Never edit** `scheduler/`, `packing/`, `experiments/` or `run.sh`. They are the authors' original code.
 2. **Never run** `run.sh`, `download_data.sh` or `experiments/*.py` directly. They start one worker per CPU core, each loading the full trace, which exceeds 8 GB. Use only the scripts named below.

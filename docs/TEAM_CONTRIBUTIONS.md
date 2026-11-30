@@ -11,7 +11,7 @@ These are provisional role numbers, not invented identities or account assignmen
 
 ## Larger runs: per-member plan
 
-The step-by-step commands for each member's larger, load-matched runs are in [MEMBER_RUN_PLAN.md](MEMBER_RUN_PLAN.md). It is written so each member can follow it directly. Only Member 1's 64,000-job point needs an overnight run; the other runs are split into chunks of about 1 h.
+The step-by-step commands for each member's larger, load-matched runs are in [MEMBER_RUN_PLAN.md](MEMBER_RUN_PLAN.md). It is written so a member's AI agent can follow it directly. Only Member 1's 64,000-job point needs an overnight run; the other runs are split into chunks of about 1 h.
 
 ## Independent work: verified starting points (2026-10-29)
 
@@ -30,7 +30,7 @@ All four contribute their own verified sections to #10/#11 later and demonstrate
 |---|---|---|---|---|
 | Pending | Pending | Pending | Pending | Pending |
 
-The initial setup and tests were done as shared setup work; do not attribute them to a student who has not performed or reviewed them. Track actual student contributions as work proceeds.
+The automated initial setup and tests are recorded as agent-assisted work; do not attribute them to a student who has not performed or reviewed them. Track actual student contributions as work proceeds.
 
 Assignment checklist from the supplied documents: 1–5 group members; paper published 2022–2026 and OS-relevant; slides due November 6, 2026 at 11:59 pm; final package due December 1, 2026 at 11:59 pm, including original paper, report, and code/results demo video. The project description says presentations occur in the final two weeks, so November 6 is a slide deadline, not a confirmed presentation date. Confirm course timezone in the LMS.
 
