@@ -20,7 +20,9 @@ OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python scripts/azure_pilot.py --experim
 
 Use a new output directory for each run. Success writes `summary.json` with `status: PASS`, `inputs.json`, and one Parquet schedule for each scheduler. The runner refuses to overwrite existing output folders. It leaves tracked historical evidence untouched.
 
-Native installation and small simulations have been tested on an **8 GB M2 MacBook Air**, macOS 26.3. A 128-job synthetic validation passed. On the checksummed Azure trace, a bounded serial runner (`scripts/azure_pilot.py`) ran the original MRIS and four baselines at 1,000–8,000 jobs, with peak RSS ≤1.4 GiB. At the paper's 8,000-job Figure 3 point the AWCT values match the published figure. Reduced-scale Figure 3/4/6 sweeps are done and labelled as such. **No figure has been reproduced at published scale**; 64,000-job runs are extrapolated at hours per MRIS run. Figure 6 should use 64,000 jobs (factor 64), not upstream `run.sh`'s 32,000. No report or presentation is being drafted yet.
+Native installation and small simulations have been tested on an **8 GB M2 MacBook Air**, macOS 26.3. A 128-job synthetic validation passed. On the checksummed Azure trace, a bounded serial runner (`scripts/azure_pilot.py`) ran the original MRIS and four baselines at 1,000–8,000 jobs, with peak RSS ≤1.4 GiB. At the paper's 8,000-job Figure 3 point the AWCT values match the published figure. Reduced-scale Figure 3/4/6 sweeps are done and labelled as such. **No figure has been reproduced at published scale**; 64,000-job runs are extrapolated at hours per MRIS run. Figure 6 should use 64,000 jobs (factor 64), not upstream `run.sh`'s 32,000.
+
+The final report and code demonstration video are in [submission/](submission/README.md).
 
 Team branches: `setup/mac-support`, `experiments/jobs`, `experiments/machines`, `experiments/resources`; use pull requests into `main`. Collaborator invitations are handled by the owner in GitHub. See the [issue backlog](https://github.com/Vishwabelaganti/mris-os-research-reproduction/issues).
 
