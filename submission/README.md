@@ -15,7 +15,7 @@ uploading the submission.
 **Before submitting:** fill in the highlighted TTU email and R# blanks in the report. Do that in the copy you upload;
 do not commit emails or student ID numbers to this public repository.
 
-## The video (8 min 29 s)
+## The video (12 min 49 s)
 
 This copy is compressed for GitHub.
 
@@ -32,14 +32,20 @@ The folder walkthrough was recorded separately, then trimmed and retimed. The ru
 Apple M5 Mac with 16 GB, with a small script typing out each command; parts are skipped or sped up and labelled on
 screen. Narration was added afterwards. The recorded 8-hour run was made earlier on an 8 GB M2 MacBook Air.
 
-**2:59 to 8:29, Aryan (Figure 4, number of machines)**
+**2:59 to 7:18, Abhinav (Figure 3, number of jobs)**
+
+The job-sampling line in `scripts/azure_pilot.py`, a live run with 500, 1,000 and 2,000 jobs (1 sample each) and its
+graph, the timing log of the 32,000-job run, and the Figure 3 graph up to 32,000 jobs. A few words near the end were
+cut.
+
+**7:18 to 12:49, Aryan (Figure 4, number of machines)**
 
 A walkthrough of `scripts/azure_pilot.py`, a quick 1,000-job run, the timing logs of the Figure 4 runs and the
-resulting graph. The volume was raised to match the first part.
+resulting graph.
 
-Parts for Figure 3 and Figure 6 are not in this video.
+Volumes were evened out between the three parts. A Figure 6 part is not in this video.
 
-## Commands shown in the run recording
+## Commands shown in the 64,000-job run recording
 
 From the repository root with `.venv` activated and `OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1`:
 
